@@ -1,6 +1,6 @@
 # README.md（JuliaStata）
-```markdown
-JuliaStata
+
+### JuliaStata
 A minimal OLS regression toolkit written in Julia, inspired by Stata.
 
 This package implements ordinary least squares estimation with formatted result output, designed for teaching and numerical econometrics practice.
@@ -13,7 +13,7 @@ Features
 - Lightweight, no heavy dependencies
 
 Project Structure
-```
+```julia
 JuliaStata/
 ├── src/
 │   ├── JuliaStata.jl   # Module entry
@@ -23,7 +23,7 @@ JuliaStata/
 ```
 
  Quick Start
- 1. Load the module
+### 1. Load the module
 ```julia
 using Revise
 using JuliaStata
@@ -66,12 +66,10 @@ res.n, res.k, res.df
 
 ## License
 MIT
-```
 
 如果你想要一份**中文版本（适合国内教学仓库）**，我也给你一份：
-```markdown
-JuliaStata
-受 Stata 风格启发、基于 Julia 实现的极简 OLS 工具包，面向计量教学与数值实验。
+
+JuliaStata 受 Stata 风格启发、基于 Julia 实现的极简 OLS 工具包，面向计量教学与数值实验。
 
 功能
 - 普通最小二乘估计
@@ -81,7 +79,7 @@ JuliaStata
 - 依赖轻量，适合课堂演示、DSGE/计量配套编程练习
 
 目录结构
-```
+```julia
 JuliaStata/
 ├── src/
 │   ├── JuliaStata.jl   # 模块入口
@@ -125,7 +123,5 @@ JuliaStata.show_ols(res; varnames=["cons", "x"])
 
  许可证
 MIT
-```
-
 直接复制保存成 `README.md` 放到仓库根目录，一起 commit 上传即可。
 你偏好中文还是英文版本？我可以微调排版。
