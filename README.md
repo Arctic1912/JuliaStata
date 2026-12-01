@@ -22,8 +22,8 @@ JuliaStata/
     └── runtest.jl      # Demo script
 ```
 
-## Quick Start
-### 1. Load the module
+ Quick Start
+ 1. Load the module
 ```julia
 using Revise
 using JuliaStata
@@ -90,7 +90,7 @@ JuliaStata/
     └── runtest.jl      # 测试示例
 ```
 
-## 使用示例
+使用示例
 ```julia
 using Revise
 using JuliaStata
