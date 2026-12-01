@@ -1,18 +1,18 @@
 # README.md（JuliaStata）
 ```markdown
-# JuliaStata
+JuliaStata
 A minimal OLS regression toolkit written in Julia, inspired by Stata.
 
 This package implements ordinary least squares estimation with formatted result output, designed for teaching and numerical econometrics practice.
 
-## Features
+Features
 - OLS coefficient estimation
 - Standard t-statistics, p-values, 95% confidence intervals
 - R², residuals and fitted values
 - Pretty printed regression table (similar to Stata output)
 - Lightweight, no heavy dependencies
 
-## Project Structure
+Project Structure
 ```
 JuliaStata/
 ├── src/
@@ -70,17 +70,17 @@ MIT
 
 如果你想要一份**中文版本（适合国内教学仓库）**，我也给你一份：
 ```markdown
-# JuliaStata
+JuliaStata
 受 Stata 风格启发、基于 Julia 实现的极简 OLS 工具包，面向计量教学与数值实验。
 
-## 功能
+功能
 - 普通最小二乘估计
 - t 统计量、p 值、95% 置信区间
 - 可决系数 R²、残差、拟合值
 - 格式化打印回归表格，输出风格贴近 Stata
 - 依赖轻量，适合课堂演示、DSGE/计量配套编程练习
 
-## 目录结构
+目录结构
 ```
 JuliaStata/
 ├── src/
@@ -96,13 +96,13 @@ using Revise
 using JuliaStata
 using LinearAlgebra
 
-# 构造数据，手动添加常数项
+构造数据，手动添加常数项
 n = 100
 x = randn(n)
 X = [ones(n) x]
 y = 1 .+ 3 .* x .+ 0.5 .* randn(n)
 
-# 回归 + 输出结果
+回归 + 输出结果
 res = JuliaStata.ols(y, X)
 JuliaStata.show_ols(res; varnames=["cons", "x"])
 ```
@@ -117,13 +117,13 @@ JuliaStata.show_ols(res; varnames=["cons", "x"])
 - `û`：残差，`ŷ`：拟合值
 - `n,k,df`：样本量、变量数、自由度
 
-## 开发计划
+开发计划
 - [ ] HC1 稳健标准误
 - [ ] VIF 多重共线性检验
 - [ ] DW 自相关检验
 - [ ] 公式语法接口 `ols(y ~ x)`
 
-## 许可证
+ 许可证
 MIT
 ```
 
