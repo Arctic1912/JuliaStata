@@ -1,0 +1,31 @@
+# Julia源码、Markdown、配置文件统一仓库内LF换行
+*.jl         text eol=lf
+*.md         text eol=lf
+*.txt        text eol=lf
+*.csv        text eol=lf
+*.dat        text eol=lf
+*.yml        text eol=lf
+*.yaml       text eol=lf
+*.json       text eol=lf
+*.toml       text eol=lf
+*.ini        text eol=lf
+*.tex        text eol=lf
+*.bib        text eol=lf
+
+# 二进制文件，不做换行转换
+*.png        binary
+*.jpg        binary
+*.jpeg       binary
+*.gif        binary
+*.pdf        binary
+*.zip        binary
+*.gz         binary
+*.tar        binary
+*.exe        binary
+*.dll        binary
+
+# 文档、Notebook
+*.ipynb      text eol=lf
+
+# 强制识别为git diff可渲染的文本
+*.rst        text eol=lf

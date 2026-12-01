@@ -1,0 +1,80 @@
+# ========== Julia 自带缓存 & 编译产物 ==========
+# 预编译缓存
+.julia/
+__pycache__/
+*.so
+*.dll
+*.dylib
+*.pyd
+*.o
+*.obj
+*.out
+*.jl.c
+*.jl.o
+*.ji
+*.jlc
+*.so.*
+build/
+deps/build.log
+deps/src/
+deps/usr/
+
+# Julia REPL history
+.julia_history
+
+# ========== PackageCompiler 打包输出（如果你以后编译exe） ==========
+builddir/
+bundle/
+app/
+*.exe
+
+# ========== 测试、仿真、数据输出（大样本dta/csv不提交仓库） ==========
+*.dta
+*.sav
+*.parquet
+*.arrow
+*.h5
+*.hdf5
+*.rds
+*.feather
+output/
+results/
+figures/
+*.log
+*.csv
+!test/*.csv   # 保留测试用的小样数据，按需注释掉
+
+# ========== IDE 编辑器文件 ==========
+# VSCode
+.vscode/
+*.code-workspace
+# JetBrains
+.idea/
+# Sublime
+*.sublime-project
+*.sublime-workspace
+# Vim
+*.swp
+*.swo
+# Emacs
+*~
+\#*\#
+# Windows
+Thumbs.db
+Desktop.ini
+# Mac
+.DS_Store
+.AppleDouble
+
+# ========== LaTeX 临时文件（如果你写论文文档） ==========
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.bbl
+*.blg
+
+# ========== 其他临时文件 ==========
+*.tmp
+*.bak
+*.backup
