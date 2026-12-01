@@ -1,5 +1,5 @@
-# pleases read me before updown
-This a documents for pkg JuliaStata.
+# Please read before contributing
+This is a document for the pkg JuliaStata.
 
 
 
