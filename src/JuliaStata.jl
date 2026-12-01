@@ -1,17 +1,14 @@
 module JuliaStata
 
-"""
-    hello(who::String)
+using LinearAlgebra
+using Statistics
+using Distributions
+using Printf
 
-Return "Hello, `who`".
-"""
-hello(who::String) = "Hello, $who"
+# 载入ols实现
+include("ols.jl")
 
-"""
-    domath(x::Number)
+# 对外导出
+export ols, show_ols
 
-Return `x + 5`.
-"""
-domath(x::Number) = x + 5
-
-end # module JuliaStata
+end # module
