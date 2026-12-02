@@ -52,7 +52,6 @@ end
 """
     show_ols(res; varnames=nothing)
 
-打印OLS回归结果表
 """
 function show_ols(res; varnames=nothing)
     β, se, t, p, ci95, R², n, k, df = res.β, res.se, res.t, res.p, res.ci95, res.R², res.n, res.k, res.df
